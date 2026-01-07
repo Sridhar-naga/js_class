@@ -1,10 +1,6 @@
  const names = ["name1","name2","name3","name4","name5"];
 
- const student = {
-    name:"sridhar",
-    id:"10921",
-    department:"cs"
- };
+
 
  for (const [index,value] of names.entries()) {
     console.log(names)
