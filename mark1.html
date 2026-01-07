@@ -1,0 +1,500 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let name="Hello Sridhar!";
+        function change (){
+            document.getElementById('text1').innerHTML = name;
+        };
+    </script>
+</head>
+<body>
+    <p id="text1">Hello World!</p>
+    <button onclick="change()">Click</button>
+</body>
+</html>
+ -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        const user = {
+            name: "Sridhar",
+            role: "Developer",
+            city: "Chennai",
+            more: function () {
+                return this.role
+            }
+        };
+        console.log(user, "object")
+        console.log(Object.keys(user), "object key");
+        console.log(Object.values(user), "object values");
+        console.log(Object.entries(user), "object entries");
+        console.log(user.more(), "function");
+        function addName() {
+            document.getElementById('name').innerHTML = `Name : ${name}`
+        };
+    </script>
+</head>
+
+<body>
+    <p id="name">Name : </p>
+    <button onclick="addName()">Click</button>
+</body>
+
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        const data = ["data1", "data2", "data3", "data4"];
+        const printArray = () => {
+            document.getElementById('demo').innerHTML = `Array length : ${data.length}`
+        };
+        console.log(data);
+        console.log(data.at(3))
+    </script>
+    <style>
+        .sample {
+            padding: 5px;
+            width: 600px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .sample1 {
+            width: 200px;
+            padding: 10px;
+            background-color: #0078d4;
+        }
+
+/* 6369062107 */
+
+        .sample2 {
+            width: 200px;
+            padding: 10px;
+            background-color: #e81123;
+        }
+
+        .sample3 {
+            width: 200px;
+            padding: 10px;
+            background-color: #000;
+            color: wheat;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="demo">Array length : </p>
+    <button onclick="printArray()">Click</button>
+    <div class="sample">
+        <div class="sample1"> sample 1 </div>
+        <div class="sample2"> sample 2 </div>
+        <div class="sample3"> sample 3 </div>
+        <div class="sample1"> sample 1 </div>
+        <div class="sample2"> sample 2 </div>
+        <div class="sample3"> sample 3 </div>
+    </div>
+
+</body>
+
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Improved Color Toggle</title>
+    <style>
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            background-color: rgba(233, 4, 4, 0.651);
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+            transition: background-color 0.3s ease; /* Smooth transition */
+        }
+        button.black {
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+    <button id="colorbtn" class="red">Color</button>
+    <script>
+        const btn = document.getElementById('colorbtn');
+        btn.addEventListener('click', () => {
+            btn.classList.toggle('black');
+            btn.classList.toggle('red');
+        });
+    </script>
+</body>
+</html> -->
+
+
+
+<!-- Get by class -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>getElementsByClassName Example</title>
+</head>
+
+<body>
+
+    <p class="text">First Paragraph</p>
+   
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+        function changeColor() {
+            const elements = document.getElementsByClassName("text");
+            const arrobj = [{
+                first:"first",
+                second:"second"
+            }];
+            console.log(typeof(arrobj));
+            console.log(elements);
+             for (let i = 0; i < elements.length; i++) {
+                elements[i].style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+
+</html> -->
+
+<!-- get tag -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>getElementsByTagName Example</title>
+</head>
+<body>
+
+    <p>Paragraph One</p>
+    <p>Paragraph Two</p>
+    <p>Paragraph Three</p>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+        function changeColor() {
+            const paragraphs = document.getElementsByTagName("p");
+
+            for (let i = 0; i < paragraphs.length; i++) {
+                paragraphs[i].style.color = "blue";
+            }
+        }
+    </script>
+
+</body>
+</html> -->
+
+<!-- query selector  -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>querySelector Event Example</title>
+    <style>
+        .btn {
+            padding: 12px 20px;
+            font-size: 16px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="btn">Click Me</button>
+
+    <script>
+        document.querySelector(".btn").addEventListener("mouseover", () => alert("Button clicked!"));
+    </script>
+
+</body>
+</html> -->
+
+<!-- DOM manipulation -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>innerText vs innerHTML</title>
+</head>
+<body>
+
+    <p id="demo">Hello World</p>
+
+    <button onclick="changeText()">Change Text</button>
+    <button onclick="changeHTML()">Change HTML</button>
+
+    <script>
+        const element = document.getElementById("demo");
+
+        function changeText() {
+            element.innerText = "<b>Hello js</b>";
+        }
+
+        function changeHTML() {
+            element.innerHTML = "<b>Hello</b>";
+        }
+    </script>
+
+</body>
+</html> 
+ -->
+
+
+<!-- DOM events -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    
+     <input type="text" id="name" placeholder="Type something">
+
+    <p id="output"></p>
+
+    <script>
+        document.getElementById("name").addEventListener("input", (e) => {
+            console.log(event,"event");
+            document.getElementById("output").innerText = e.target.value;
+        });
+    </script>
+
+
+     <select id="city">
+        <option value="">Select City</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Bangalore">Bangalore</option>
+    </select>
+
+    <script>
+        document.getElementById("city").addEventListener("change", (e) => {
+            alert(e.target.value);
+        });
+    </script> 
+
+
+
+    
+
+     
+ <form id="myForm">
+        <input type="text" placeholder="Enter name">
+     <button >add</button>  
+     <button type="reset">reset</button>
+    </form>
+
+     
+    <script>
+        document.getElementById("myForm").addEventListener("submit", (e) => {
+            e.preventDefault(); // stops page refresh
+            alert("Form submitted");
+        });
+    </script>  
+
+
+
+     <div id="box" style="width:150px;height:150px;background:red;"></div>
+
+    <script>
+        document.getElementById("box").addEventListener("mouseover", () => {
+            document.getElementById("box").style.background = "green";
+        });
+    </script> 
+
+
+    
+
+    <form id="myForm">
+        <input type="text" name="username" placeholder="Enter name" />
+        <input type="email" name="email" placeholder="Enter email" />
+        <button type="submit">Submit</button>
+        <button >reset</button> 
+    </form>
+
+    <script>
+        document.getElementById("myForm").addEventListener("submit", (e) => {
+            e.preventDefault(); 
+
+            const form = e.target;
+            console.log(form,"form");
+            const name = form.username.value;
+            console.log(form.username.value,"username");
+            const email = form.email.value;
+
+            alert(
+                "Name: " + name + "\n" +
+                `Email: ${email}`
+            );
+        });
+    </script>
+</body>
+
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Hello World</h1>
+    <script src="./mark2.js"></script>
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic CRUD</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input { padding: 8px; }
+    button { padding: 8px 12px; margin-left: 5px; }
+    li { margin: 8px 0; }
+  </style>
+</head>
+<body>
+
+  <h2>Dynamic CRUD using JavaScript</h2>
+
+  <input type="text" id="nameInput" placeholder="Enter name">
+  <button onclick="details()">Add</button>
+
+  <ul id="list">
+  
+  </ul>
+
+  <script src="./mark2.js"></script>
+</body>
+</html>
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD using Array of Objects</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <h2>CRUD Operations (Array of Objects)</h2>
+
+  <div class="form-container">
+    <input type="text" id="name" placeholder="Enter Name" />
+    <input type="email" id="email" placeholder="Enter Email" />
+    <input type="number" id="age" placeholder="Enter Age" />
+    <button onclick="addData()">Add</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Age</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+<script src="./mark2.js"></script>
+</body>
+</html>  
+ -->
+
+ <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FakeStore Products</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <h1>FakeStore Products</h1>
+  <div id="product-container"></div>
+
+  <script src="./mark3.js"></script>
+</body>
+</html>  -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Input Box Example</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>User Details</h2>
+
+    <input type="text" id="name" placeholder="Enter your name" />
+    <input type="number" id="age" placeholder="Enter your age" />
+
+    <button onclick="showData()">Submit</button>
+
+    <p id="output"></p>
+  </div>
+
+  <script src="./mark3.js"></script>
+</body>
+</html> -->
